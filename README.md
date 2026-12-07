@@ -1,8 +1,12 @@
-# Apple Stock Price Prediction using LSTM
+# Apple Stock Price Prediction
 
 ## Overview
 
 This project is a Machine Learning and Deep Learning-based Apple Stock Price Prediction System developed using multiple forecasting models. The system analyzes historical Apple stock data and predicts future stock prices using advanced time-series forecasting techniques. The final deployed model uses LSTM for accurate 30-day stock price forecasting.
+
+## 🚀 Live Demo
+
+[Click here to try the Apple Stock Price Prediction]()
 
 ## Features
 - Historical stock price analysis
